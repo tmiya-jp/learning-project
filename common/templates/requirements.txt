@@ -1,0 +1,24 @@
+[project]
+name = "assignment"
+version = "0.1.0"
+description = "Assignment project"
+requires-python = ">=3.10"
+dependencies = [
+"numpy",
+"pandas",
+"matplotlib",
+"scikit-learn",
+"ipykernel"
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+
+write_file "$COMMON_DIR/templates/requirements.txt" <<'EOF'
+numpy
+pandas
+matplotlib
+scikit-learn
+ipykernel
